@@ -1,6 +1,6 @@
 # Redlabel Launcher — Grand Theft Auto VI (VODKA DX12)
 
-Tek dosya taşınabilir **GTA VI** başlatıcısı (**v3.0.0**).
+Tek dosya taşınabilir **GTA VI** başlatıcısı.
 
 ## Öne Çıkan Özellikler
 - **Tek Dosya Taşınabilir EXE:** Kurulum gerektirmez, sıfır GTA VI klasörünü otomatik tanır ve tüm eksik bileşenleri (VODKA, Türkçe Yama, 10 Resmi SDK, Redlabel Mod & Tema, MFG Unlocker, GTA V Tuşları) 7 adımda kurar.
